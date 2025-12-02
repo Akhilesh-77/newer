@@ -1,0 +1,51 @@
+<html>
+    <head>
+        <title> BMI CALCI </title>
+
+        <style>
+            body{
+                padding: 6px;
+
+            }
+            input, button{
+                display: block;
+                padding: 14px;
+                width: 150px;
+            }
+            button{
+                background: black;
+                color: white;
+                border: none;
+                cursor: pointer;
+
+            }
+            h3{
+                margin-bottom: 6px;
+                
+            }
+        </style>
+
+
+    </head>
+
+    <body>
+        <input type="number" id="w" placeholder="weight(kg)">
+        <input type="number" id="h" placeholder="height(cm)">
+
+        <button onclick="calc()">submit</button>
+        <div id="o"></div>
+
+
+        <script>
+        function calc(){
+            let w=document.getElementById("w").value;
+            let h=document.getElementById("h").value/100;
+
+            let bmi=w/(h*h);
+        
+
+            document.getElementById("o").innerHTML="Your BMI:" +bmi.toFixed(2);
+        }
+        </script>
+    </body>
+</html>
